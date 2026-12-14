@@ -1,0 +1,22 @@
+{
+  "name": "creditferry-node-typescript-stripe-example",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "build": "tsc",
+    "test": "npm run build && node --test tests/*.test.ts"
+  },
+  "dependencies": {
+    "creditferry": "https://github.com/creditferry/sdks/releases/download/typescript-v0.1.0/creditferry-0.1.0.tgz",
+    "stripe": "^18.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.19.0",
+    "typescript": "~5.9.3"
+  }
+}
