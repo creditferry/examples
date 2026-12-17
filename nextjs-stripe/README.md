@@ -1,6 +1,6 @@
 # Next.js App Router + Stripe + CreditFerry Example
 
-A runnable **Next.js 15 (App Router + TypeScript)** starter showing how to add prepaid credit wallets to an app while keeping your own **Stripe Checkout** (0% revenue share).
+A runnable **Next.js 16 (App Router + TypeScript)** starter showing how to add prepaid credit wallets to an app while keeping your own **Stripe Checkout** (0% revenue share).
 
 ## What it demonstrates
 
