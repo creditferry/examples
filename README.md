@@ -13,8 +13,10 @@ Runnable end-to-end starter apps showing how to integrate [CreditFerry](https://
 ## Links
 
 - **Website & Console:** https://creditferry.dev
+- **Next.js 16 + Stripe Prepaid Credits Guide:** https://creditferry.dev/blog/stripe-prepaid-credits-nextjs
 - **Integration Docs:** https://creditferry.dev/docs
 - **API Reference:** https://creditferry.dev/api
+- **Engineering Blog:** https://creditferry.dev/blog
 - **AI Agent Skill (`SKILL.md`):** https://creditferry.dev/SKILL.md
 - **Official SDKs:** https://github.com/creditferry/sdks
 

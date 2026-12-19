@@ -2,6 +2,8 @@
 
 A runnable **Next.js 16 (App Router + TypeScript)** starter showing how to add prepaid credit wallets to an app while keeping your own **Stripe Checkout** (0% revenue share).
 
+> **Step-by-step walkthrough:** [How to Build a Stripe Prepaid Credits System in Next.js 16](https://creditferry.dev/blog/stripe-prepaid-credits-nextjs)
+
 ## What it demonstrates
 
 - **Lazy wallet creation** (`GET /api/wallet`) with deterministic `idempotencyKey: "wallet:${userId}"`
